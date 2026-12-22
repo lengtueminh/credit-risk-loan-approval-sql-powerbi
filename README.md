@@ -32,7 +32,6 @@ Dashboard Power BI gồm bốn chỉ số tổng quan, biểu đồ theo nhóm �
 
 ![Dashboard phân tích rủi ro tín dụng](dashboard_portfolio_final.png)
 
-File Power BI chưa có trong repository này.
 
 ## Cách thực hiện
 
@@ -44,6 +43,7 @@ File Power BI chưa có trong repository này.
 ## Cấu trúc repository
 
 ```text
+├── dashboard_portfolio_final.png  # Ảnh dashboard
 ├── run_project.py           # Nạp dữ liệu và chạy báo cáo SQL
 ├── sql/
 │   ├── 01_views.sql         # View và các nhóm phân tích
@@ -60,7 +60,7 @@ Cần Python 3 và SQLite có hỗ trợ window functions. Pipeline dùng thư v
 2. Chạy `python run_project.py`.
 3. Kết quả được xuất vào thư mục `output/`. Script sẽ ghi đè database và các báo cáo do nó tạo.
 
-**Lưu ý:** `Loan.csv` chưa được đưa lên repository, vì vậy hiện chưa thể chạy lại phân tích chỉ từ các file trên GitHub. Xem thêm [hướng dẫn Power BI](POWER_BI.md) để biết các measures và cách dựng báo cáo.
+Dữ liệu đầu vào `Loan.csv` không được đính kèm trong repository. Các measures và hướng dẫn dựng báo cáo được trình bày trong [hướng dẫn Power BI](POWER_BI.md).
 
 ## Giới hạn dữ liệu
 
@@ -68,4 +68,3 @@ Cần Python 3 và SQLite có hỗ trợ window functions. Pipeline dùng thư v
 - Ngày hồ sơ trải từ năm 2018 đến 2072, có nhiều ngày trong tương lai; không dùng dữ liệu ngày để kết luận xu hướng kinh doanh thực tế.
 - Không có kết quả trả nợ sau cấp vay, nên không thể tính tỷ lệ vỡ nợ thực tế, PD hay ECL. `PreviousLoanDefaults` chỉ thể hiện tiền sử vỡ nợ.
 - Các ngưỡng chia nhóm điểm tín dụng và DTI được chọn để phân tích mô tả, không phải chính sách tín dụng đã được xác nhận.
-
