@@ -30,7 +30,9 @@ Các kết quả trên mô tả dữ liệu đang có, không chứng minh nguy�
 
 Dashboard Power BI gồm bốn chỉ số tổng quan, biểu đồ theo nhóm điểm tín dụng và mục đích vay, cùng ma trận điểm tín dụng × DTI. Hai slicer cho phép lọc theo **mục đích vay** và **tình trạng việc làm**.
 
-Ảnh dashboard và file Power BI chưa có trong repository này.
+![Dashboard phân tích rủi ro tín dụng](dashboard_portfolio_final.png)
+
+File Power BI chưa có trong repository này.
 
 ## Cách thực hiện
 
@@ -66,3 +68,4 @@ Cần Python 3 và SQLite có hỗ trợ window functions. Pipeline dùng thư v
 - Ngày hồ sơ trải từ năm 2018 đến 2072, có nhiều ngày trong tương lai; không dùng dữ liệu ngày để kết luận xu hướng kinh doanh thực tế.
 - Không có kết quả trả nợ sau cấp vay, nên không thể tính tỷ lệ vỡ nợ thực tế, PD hay ECL. `PreviousLoanDefaults` chỉ thể hiện tiền sử vỡ nợ.
 - Các ngưỡng chia nhóm điểm tín dụng và DTI được chọn để phân tích mô tả, không phải chính sách tín dụng đã được xác nhận.
+
