@@ -1,0 +1,13 @@
+{
+  "name": "Credit Risk Portfolio",
+  "dataColors": [
+    "#168A88",
+    "#3F6EA5",
+    "#E4A55A",
+    "#D96B69",
+    "#8E9EB3"
+  ],
+  "background": "#F2F5FA",
+  "foreground": "#15253C",
+  "tableAccent": "#168A88"
+}
